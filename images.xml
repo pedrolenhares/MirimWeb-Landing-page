@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data>
+
+  <slides>
+    <slide id="0" type="mobile">
+      <image>images/orange_phones.jpg</image>
+      <title>
+        <highlight>Coletores indicadores</highlight>,
+        seja o que for estará na palma de sua mão para
+        <highlight>acesso rápido</highlight>.
+      </title>
+    </slide>
+
+    <slide id="1" type="web">
+      <image>images/orange_notebook.jpg</image>
+      <title>
+        Tenha seu <highlight>espaço profissional na internet</highlight>
+        com um site que entenda suas <highlight>dores</highlight>.
+      </title>
+    </slide>
+
+    <slide id="2" type="desktop">
+      <image>images/orange_computer.jpg</image>
+      <title>
+        Processos complexos executados direto no computador,
+        <highlight>sem depender de rede</highlight>.
+      </title>
+    </slide>
+  </slides>
+
+  <assets>
+    <images folder="images">
+      <image id="footer-bg" src="footer-bg.png" />
+      <image id="logo" src="logo.png" />
+    </images>
+  </assets>
+
+</data>

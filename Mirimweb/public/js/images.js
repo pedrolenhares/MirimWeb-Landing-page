@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
-  fetch('images.xml')
+  fetch('/data/images.xml')
     .then(res => {
       if (!res.ok) throw new Error('XML não carregou');
       return res.text();

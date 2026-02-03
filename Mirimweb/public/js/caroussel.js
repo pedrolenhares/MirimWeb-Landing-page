@@ -6,7 +6,7 @@ const tabBtns = document.querySelectorAll('.tab-btn-v3');
 
 const img = document.getElementById('carouselImage');
 
-fetch('images.xml')
+fetch('/data/images.xml')
   .then(res => res.text())
   .then(str => new DOMParser().parseFromString(str, 'text/xml'))
   .then(xml => {
@@ -20,7 +20,6 @@ function goToSlide(index) {
 
   currentSlide = index;
 
-  /* TEXTO */
   textSlides.forEach((slide, i) => {
     slide.classList.toggle('opacity-100', i === index);
     slide.classList.toggle('opacity-0', i !== index);
